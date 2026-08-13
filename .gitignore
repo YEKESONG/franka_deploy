@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Runtime artifacts
+obs_dump/
+*.npy
+*.log
+*.pid
+
+# Editors / tooling
+.vscode/
+.idea/
+.claude/
+*.swp
+.DS_Store
